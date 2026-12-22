@@ -7,11 +7,9 @@ public:
         }
         int sum=0;
         sort(arr.begin(),arr.end(),greater{});
-        for(int i=0;i<arr.size();i++){
-            if (k==0){
-                sum+=arr[i];
-            }
-            else k--;
+        for(int i=k;i<arr.size();i++){
+            // if (k==0){
+            sum+=arr[i];
         }
         return sum;
     }
